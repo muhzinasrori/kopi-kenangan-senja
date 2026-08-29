@@ -1,0 +1,8 @@
+#abaikan folder node modules
+node_modules/
+
+#abaikan file package.json
+package.json
+
+#abaikan file package-lock.json
+package-lock.json
